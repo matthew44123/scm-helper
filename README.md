@@ -1,4 +1,10 @@
 # scm-helper
+
+-Depreciated:since the new UI update,the script no longer works-
+
+
+
+
 a script for tf2 providing various links,better visuals for checking effects on Steam Community Market
 
 Requires [Tempermonkey](https://www.tampermonkey.net/)
